@@ -1,1 +1,1 @@
-this creates more realistic characters from a list of featurees
+this creates more realistic characters from a list of features
